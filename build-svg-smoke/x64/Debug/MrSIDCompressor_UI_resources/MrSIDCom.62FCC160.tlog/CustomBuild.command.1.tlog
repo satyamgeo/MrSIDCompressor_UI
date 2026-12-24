@@ -1,0 +1,22 @@
+^C:\USERS\INDIA7\WORKSPACE\MAIN\MRSIDCOMPRESSOR_UI\BUILD-SVG-SMOKE\CMAKEFILES\A5483DEEA9E2E7AC7DFFA5D466AD5B59\MRSIDCOMPRESSOR_UI_RESOURCES.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E make_directory C:/Users/india7/WorkSpace/main/MrSIDCompressor_UI/build-svg-smoke/Debug/resources/icons/lucide
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E copy_directory C:/Users/india7/WorkSpace/main/MrSIDCompressor_UI/resources/icons/lucide C:/Users/india7/WorkSpace/main/MrSIDCompressor_UI/build-svg-smoke/Debug/resources/icons/lucide
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\INDIA7\WORKSPACE\MAIN\MRSIDCOMPRESSOR_UI\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/india7/WorkSpace/main/MrSIDCompressor_UI -BC:/Users/india7/WorkSpace/main/MrSIDCompressor_UI/build-svg-smoke --check-stamp-file C:/Users/india7/WorkSpace/main/MrSIDCompressor_UI/build-svg-smoke/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

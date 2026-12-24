@@ -1,0 +1,4 @@
+C:/Users/india7/WorkSpace/main/MrSIDCompressor_UI/build/CMakeFiles/MrSIDCompressor_UI.dir
+C:/Users/india7/WorkSpace/main/MrSIDCompressor_UI/build/CMakeFiles/MrSIDCompressor_UI_resources.dir
+C:/Users/india7/WorkSpace/main/MrSIDCompressor_UI/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/india7/WorkSpace/main/MrSIDCompressor_UI/build/CMakeFiles/ZERO_CHECK.dir

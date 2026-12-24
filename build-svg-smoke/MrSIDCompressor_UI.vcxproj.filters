@@ -1,0 +1,42 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\Users\india7\WorkSpace\main\MrSIDCompressor_UI\src\main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\india7\WorkSpace\main\MrSIDCompressor_UI\src\MainFrame.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\india7\WorkSpace\main\MrSIDCompressor_UI\src\ActionButton.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\india7\WorkSpace\main\MrSIDCompressor_UI\src\ImageMetadata.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="C:\Users\india7\WorkSpace\main\MrSIDCompressor_UI\src\MainFrame.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\india7\WorkSpace\main\MrSIDCompressor_UI\src\ActionButton.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\india7\WorkSpace\main\MrSIDCompressor_UI\src\ImageMetadata.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\india7\WorkSpace\main\MrSIDCompressor_UI\src\Theme.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\india7\WorkSpace\main\MrSIDCompressor_UI\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{C72E61F0-5C48-3240-871C-F355E3B7E8AF}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{2D28E433-77C7-381A-8161-2D5DF686B39B}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
